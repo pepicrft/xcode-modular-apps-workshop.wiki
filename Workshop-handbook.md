@@ -8,6 +8,7 @@
 ### 📖 About the workshop
 - Encourage people to participate.
 - Invite them to give feedback after the workshop.
+- Ask them to raise their hands if they get lost or can't follow.
 
 ### 📖 Modular apps
 - Why modular apps.
