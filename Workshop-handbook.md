@@ -57,7 +57,7 @@
 
 > If you couldn't complete this step, you can checkout the tag `0.2.0` and continue the workshop.
 
-# 4. Automating the generation of the IssuesKit project
+## 4. Automating the generation of the IssuesKit project
 - 👨‍💻 Automate the generation of IssuesKit:
   - 👨‍💻 Create a `project.yml`.
   - 👨‍💻 Update the Rake task.
@@ -84,31 +84,46 @@
 > If you couldn't complete this step, you can checkout the tag `0.4.0` and continue the workshop.
 
 ## 6. Creating an iMessage application
-- Create a new target using Xcode.
-- Enable app groups to generate the `iMessage.entitlements` file.
-- Reorganize target sources and resources.
-- Add the new target to the app `project.yml`.
-**Before jumping to the next step:** Everyone should be able to generate the project, and compile and run the iMessage extension.
+- 👭 Create a new target using Xcode.
+- 👭 Enable app groups to generate the `iMessage.entitlements` file.
+- 👭 Reorganize target sources and resources.
+- 👭 Add the new target to the app `project.yml`.
+- 👭 Generate Xcode project.
+
+**Am I ready to continue?**
+- ✅ iOS app should compile and run.
+- ✅ iMessage extension should compile and run.
+
+> If you couldn't complete this step, you can checkout the tag `0.5.0` and continue the workshop.
 
 ## 7. Creating IssuesUI
-- 🌱 Ask them to do create an `IssuesUI` framework that depends on `IssuesKit`:
-  - Copy IssuesKit.
-  - Remove sources and tests.
-  - Remove the test target.
-  - Move the cell from the main app.
-  - Link the framework from the main app.
-  - Update the imports and make sure that the cell can be used from the app.
-  - Update Rakefile to include the new project.
-**Before jumping to the next step:** Everyone should be able to compile and run the main iOS application.
+- 👨‍💻 Create `IssuesUI` that depends on `IssuesKit` and extract `IssueCell`:
+  - 👨‍💻 Copy IssuesKit.
+  - 👨‍💻 Remove sources and tests.
+  - 👨‍💻 Remove the test target.
+  - 👨‍💻 Move the cell from the main app.
+  - 👨‍💻 Link the framework from the main app.
+  - 👨‍💻 Update the imports and make sure that the cell can be used from the app.
+  - 👨‍💻 Update Rakefile to include the new project.
+
+**Am I ready to continue?**
+- ✅ iOS app should compile and run (with the `IssueCell` in the new `IssueView`)
+- ✅ iMessage extension should compile and run.
+
+> If you couldn't complete this step, you can checkout the tag `0.6.0` and continue the workshop.
 
 ## 8. Creating ShareIssue view controller
-- Update SecureStore's keychain to use the shared group.
-- Verify that the entitlements and signing are ok.
-- Implement the view controller.
-**Before jumping to the next step:** Everyone should be able to compile, and run a functional iMessage extension that can share issues with other people.
+- 👭 Update SecureStore's keychain to use the shared group.
+- 👭 Verify that the entitlements and signing are ok.
+- 👭 Implement the view controller.
+
+**Am I ready to continue?**
+- ✅ The iMessage extension should compile and run and you should be able to share issues from the list.
+
+> If you couldn't complete this step, you can checkout the tag `0.7.0` and continue the workshop.
 
 
-## Common issues.
+## Common issues. // TODO
 - Crashes because of an invalid group.
 - The app cannot be built right now.
   - Ensure the info.plist is properly setup.
