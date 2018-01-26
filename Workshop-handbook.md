@@ -4,6 +4,11 @@
 - 👨‍💻: Developers working on their own.
 - 👭: Attendees and mentor pairing together.
 
+#### Requirements
+- Homebrew
+- Xcode 9.2
+- Ruby 2.x.x
+
 ## 1. Workshop introduction
 
 ### 📖 About the workshop
@@ -122,6 +127,11 @@
 
 > If you couldn't complete this step, you can checkout the tag `0.7.0` and continue the workshop.
 
+## 9. From Rake to Sake
+- 👭 Install Sake if you didn't have it installed.
+- 👭 Create a new `Sakefile.swift`.
+- 👭 Generate Xcode project to edit the `Sakefile.swift.`
+- 👭 Migrate tasks from the `Rakefile`.
 
 ## Common issues. // TODO
 - Crashes because of an invalid group.
