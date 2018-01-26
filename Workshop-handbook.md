@@ -5,24 +5,24 @@
 
 ## 1. Workshop introduction
 
-### About the workshop
+### 📖 About the workshop
 - Encourage people to participate.
 - Invite them to give feedback after the workshop.
 
-### A bit of theory
+### 📖 Modular apps
 - Why modular apps.
 - What are the advantages and disadvantages of modular apps.
 - Multi-target vs multi-project.
 - Static and dynamic linking.
 - Embedding dynamic frameworks.
 
-### Goals
+### 📖 Goals
 - Have a better understanding of a modular architecture *(frameworks, libraries, linking, dependencies)*
 - Getting rid of Xcode projects in your repos using [XcodeGen](https://github.com/yonaskolb/xcodegen)
 - Sharing code and UI components across different products.
 - Automate tasks in Swift using [Sake](https://github.com/xcodeswift/sake)
 
-### How
+### 📖 How
 - Issues app.
 - Features and structure.
 - External dependencies.
