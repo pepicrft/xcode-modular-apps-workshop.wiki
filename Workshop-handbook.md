@@ -51,27 +51,37 @@
 - 👭 Add the Xcode project to the `.gitignore`.
 
 **Am I ready to continue?**
-- ✅ GitHubKit project is not part of the GitHub repository anymore *(`git rm -r --cached .`)*.
+- ✅ GitHubKit project is not part of the git repository anymore *(`git rm -r --cached .`)*.
 - ✅ GitHubKit scheme compiles and the tests run.
 - ✅ Issues app compiles and runs on the simulator.
 
 > If you couldn't complete this step, you can checkout the tag `0.2.0` and continue the workshop.
 
 # 4. Automating the generation of the IssuesKit project
-- 🌱 Ask them to do something similar with IssuesKit:
-  - Create a `project.yml`.
-  - Update the Rake task.
-  - Add the project to the `.gitignore`.
-- Define the dependency between `IssuesKit` and `GitHubKit`.
+- 👨‍💻 Automate the generation of IssuesKit:
+  - 👨‍💻 Create a `project.yml`.
+  - 👨‍💻 Update the Rake task.
+  - 👨‍💻 Add the project to the `.gitignore`.
+- 👭 Define the dependency between `IssuesKit` and `GitHubKit`.
 
-**Before jumping to the next step:** Everyone should be able to generate the project, compile the `IssuesKit` target and compile and run the application.
+**Am I ready to continue?**
+- ✅ IssuesKit project is not part of the git repository anymore *(`git rm -r --cached .`)*.
+- ✅ IssuesKit scheme compiles and the tests run.
+- ✅ Issues app compiles and runs on the simulator.
+
+> If you couldn't complete this step, you can checkout the tag `0.3.0` and continue the workshop.
 
 ## 5. Automating the generation of the App project
-- 🌱 Ask them to do something similar with the App:
-  - Create a `project.yml`.
-  - Update the Rake task.
-  - Add the project to the `.gitignore`.
-**Before jumping to the next step:** Everyone should be able to generate the project, and compile and run the `App`.
+- 👨‍💻 Automate the generation of the App:
+  - 👨‍💻 Create a `project.yml`.
+  - 👨‍💻 Update the Rake task.
+  - 👨‍💻 Add the project to the `.gitignore`.
+
+**Am I ready to continue?**
+- ✅ App project is not part of the git repository anymore *(`git rm -r --cached .`)*.
+- ✅ App scheme compiles and the tests run.
+
+> If you couldn't complete this step, you can checkout the tag `0.4.0` and continue the workshop.
 
 ## 6. Creating an iMessage application
 - Create a new target using Xcode.
