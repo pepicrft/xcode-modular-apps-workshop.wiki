@@ -38,7 +38,7 @@
 - 👭 Check the App Groups settings *(entitlements file)* and app signing.
 - 👭 Run the app using Xcode.
 
-**Am I ready for the next step?**
+**Am I ready to continue?**
 - ✅ Your app compiles.
 - ✅ You are able to login using GitHub.
 - ✅ You see the issues assigned to you on the screen.
