@@ -24,14 +24,14 @@
 - Automate tasks in Swift using [Sake](https://github.com/xcodeswift/sake)
 
 ### 📖 How
-- Issues app.
+- Building Issues app.
 - Features and structure.
 - External dependencies.
-- Workshop plan
+- Workshop plan.
 
 ## 2. Getting the project running
-- Checkout the project and go to tag 0.1.0
-- Install bundle dependencies `bundle install`
+- Checkout the project and go to tag `0.1.0`.
+- Install bundle dependencies `bundle install`.
 - Fetch dependencies with `bundle exec rake dependencies`.
 - Register a new app on GitHub and update `Constants.swift`.
 - Check the App Groups settings *(entitlements file)* and app signing.
