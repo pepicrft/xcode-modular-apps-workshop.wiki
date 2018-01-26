@@ -44,13 +44,18 @@
 - ✅ You see the issues assigned to you on the screen.
 
 ## 3. Automating the generation of the GitHubKit project
-- Install XcodeGen if they don't have it installed.
-- Create a base `Projects/project.yml` file.
-- Create a `Projects/GitHubKit/project.yml` file.
-- Add a Rake task to generate projects.
-- Add the Xcode project to the `.gitignore`.
+- 👭 Install XcodeGen if they don't have it installed.
+- 👭 Create a base `Projects/project.yml` file.
+- 👭 Create a `Projects/GitHubKit/project.yml` file.
+- 👭 Add a Rake task to generate projects.
+- 👭 Add the Xcode project to the `.gitignore`.
 
-**Before jumping to the next step:** Everyone should be able to generate the project, compile the `GitHubKit` target and compile and run the application.
+**Am I ready to continue?**
+- ✅ GitHubKit project is not part of the GitHub repository anymore *(`git rm -r --cached .`)*.
+- ✅ GitHubKit scheme compiles and the tests run.
+- ✅ Issues app compiles and runs on the simulator.
+
+> If you couldn't complete this step, you can checkout the tag `0.2.0` and continue the workshop.
 
 # 4. Automating the generation of the IssuesKit project
 - 🌱 Ask them to do something similar with IssuesKit:
