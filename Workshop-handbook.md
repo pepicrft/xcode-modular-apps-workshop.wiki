@@ -1,3 +1,4 @@
+#### Emoji cheatsheet
 - 📖: Theory, introduction of concepts.
 - ❓: Questions for the attendees. 
 - 👨‍💻: Developers working on their own.
