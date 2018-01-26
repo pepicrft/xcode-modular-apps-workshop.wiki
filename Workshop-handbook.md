@@ -1,5 +1,6 @@
-👩‍🏫: 
-👨‍💻: Developers working
+- 📖: Theory, introduction of concepts.
+- 🙋‍♂️: Questions for the attendees. 
+- 👨‍💻: Developers working on their own.
 
 ## 1. Workshop introduction
 
